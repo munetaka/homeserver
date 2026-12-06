@@ -29,7 +29,7 @@ package = true
 
 [dependency-groups]
 dev = [
-    "hypothesis>=6.170.17",
+    "hypothesis>=6.170.24",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
     "pyyaml>=6.0.4",
